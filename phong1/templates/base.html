@@ -1,0 +1,73 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="{% static 'css/css.css' %}" />
+    <title>{% block title %}{% endblock %}</title>
+  </head>
+
+  <body>
+    <header>
+      <div id="menu">
+        <ul class="nav-menu menu">
+          <img id = "logo" src='{% static 'images/210-2105784_kimetsu-no-yaiba-wikia-hd-png-download.webp '%}'/>
+          <div id="header-left">
+            <li><a href="trangchu.html">TRANG CHỦ</a></li>
+            <li><a href="sanpham1.html">SẢN PHẨM</a></li>
+            <li><a href="">KHÓA HỌC</a></li>
+            <li><a href="">BLOG</a></li>
+          </div>
+          <div id="header-right">
+            <li><a href="dangnhap.html" class="">ĐĂNG NHẬP</a></li>
+            <li><a href="dangky.html">ĐĂNG KÝ</a></li>
+          </div>
+        </ul>
+      </div>
+    </header>
+    {% block content %} {% endblock %}
+    <footer>
+      <div id="footer">
+        <div class="content">
+          <div id="part1">
+            <h2>HƯỚNG DẪN - CHIA SẺ</h2>
+            <ul>
+              <li>12 BÀI HƯỚNG DẪN THỔI SÁO MIỄN PHÍ</li>
+              <li>CẢM ÂM MIỄN PHÍ</li>
+              <li>FANPAGE SÁO TRÚC</li>
+              <li>GRUOP HỌC SÁO</li>
+            </ul>
+          </div>
+          <div id="part2">
+            <h2>HỖ TRỢ KHÁCH HÀNG</h2>
+            <ul>
+              <li>BẢO HÀNH, ĐỔI HÀNH</li>
+              <li>HƯỚNG DẪN BẢO QUẢN</li>
+              <li>ĐẠI LÍ SÁO TRÚC</li>
+            </ul>
+          </div>
+          <div id="part3">
+            <h2>THÔNG TIN LIÊN HỆ</h2>
+            <ul>
+              <li>SÁO TRÚC GIÓ XUÂN</li>
+              <li>CÔNG TY CỔ PHẦN ĐẦU TƯ THƯƠNG MẠI & DỊCH VỤ SÁO TRÚC</li>
+              <li>EMAIL</li>
+              <li>ĐỊA CHỈ</li>
+              <li>WEBSITE</li>
+              <li>FACAEBOOK</li>
+            </ul>
+          </div>
+          <div id="part4">
+            <h2>BẢN ĐỒ CHỈ ĐƯỜNG</h2>
+            <a
+              href="https://www.google.com/maps/place/WPMG%2BXP8,+Mai+L%C4%A9nh,+H%C3%A0+%C4%90%C3%B4ng,+H%C3%A0+N%E1%BB%99i,+Vi%E1%BB%87t+Nam/@20.9348101,105.7265182,18z/data=!4m6!3m5!1s0x3134527ba9002e51:0xde1720e7ba630ac6!8m2!3d20.9348914!4d105.7268882!16s%2Fg%2F11kzjfc37y?hl=vi-VN&entry=ttu"
+            >
+              <img src="1.PNG" alt="loading" />
+            </a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

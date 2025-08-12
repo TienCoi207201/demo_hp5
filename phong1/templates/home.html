@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %}Home{% endblock %}
+{% block content %}
+    <div id="container">
+        <div id="left"></div>
+        <div id="content">
+            <h1>SẢN PHẨM CẬP NHẬT</h1>
+            <div id="grid-product">
+                {% for item in data %}
+                    <div class="card">
+                        <img 
+                            src="{{ item.link1 }}"
+                            alt=""
+                            class="product-image" 
+                        >
+                        <div class="card-body">
+                            <a href="{% url 'sanphamchitiet' item.id %}">
+                                <div class="card-title">{{ item.name }}</div>
+                            </a>
+                            <div class="card-subtitle">{{ item.newPrice }}</div>
+                        </div>
+                    </div>
+                {% endfor %}
+            </div>
+        </div>
+        <div id="right"></div>
+    </div>
+{% endblock %}
